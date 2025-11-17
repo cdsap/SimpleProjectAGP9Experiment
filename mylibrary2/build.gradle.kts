@@ -1,3 +1,7 @@
+import org.jetbrains.kotlin.gradle.dsl.KotlinAndroidProjectExtension
+import kotlin.apply
+import kotlin.jvm.java
+
 plugins {
     alias(libs.plugins.android.library)
     alias(libs.plugins.kotlin.android)
@@ -37,4 +41,11 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+}
+
+extensions.getByType(KotlinAndroidProjectExtension::class.java).apply {
+    jvmToolchain(23)
+}
+extensions.getByType(org.gradle.api.plugins.JavaPluginExtension::class.java).apply {
+    toolchain.languageVersion.set(org.gradle.jvm.toolchain.JavaLanguageVersion.of(23))
 }

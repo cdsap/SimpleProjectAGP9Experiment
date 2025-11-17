@@ -43,6 +43,8 @@ android {
 dependencies {
     implementation(project(":mylibrary"))
     implementation(project(":mylibrary2"))
+    implementation(project(":mylibrary3"))
+    implementation(project(":mylibrary4"))
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
