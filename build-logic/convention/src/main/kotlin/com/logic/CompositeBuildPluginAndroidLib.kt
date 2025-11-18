@@ -13,7 +13,7 @@ class CompositeBuildPluginAndroidLib : Plugin<Project> {
         with(target) {
             with(pluginManager) {
                 apply("com.android.library")
-                
+                apply("kotlin-android")
                 apply("com.google.devtools.ksp")
                 apply("dagger.hilt.android.plugin")
                 apply("org.jetbrains.kotlin.plugin.compose")

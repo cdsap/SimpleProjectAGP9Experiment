@@ -16,6 +16,7 @@ class CompositeBuildPluginAndroidApp : Plugin<Project> {
         with(target) {
             with(pluginManager) {
                 apply("com.android.application")
+                apply("kotlin-android")
                 
                 apply("com.google.devtools.ksp")
                 apply("dagger.hilt.android.plugin")
